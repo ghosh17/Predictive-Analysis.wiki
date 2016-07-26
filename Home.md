@@ -38,6 +38,7 @@ Now we are manufacturing a new car. It goes through all the stages of a car in t
  2. Agglomerative clustering-
 * Initially, treat all data-points as cluster
 ![](https://github.com/ghosh17/Predictive-Analysis/blob/master/cluster_agg.png)
+* Here we have 5 clusters {A,B}, {C}, {D}, {E.F.G} and {H}. Which means the selected value for k in this case was k=5.
 * As we increase or decrease the value of k the number of clusters increases or decreases respectively.
 
 # Error Handling 
