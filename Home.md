@@ -55,6 +55,7 @@ http://hortonworks.com/hadoop-tutorial/using-commandline-manage-files-hdfs/
 http://hortonworks.com/hadoop-tutorial/using-commandline-manage-files-hdfs/
 
 
-# Hints
+# Tips
 * When configuring Hive don't Waste your time on Derby.
-
+* Make sure mapreduce works. Test extensively. We aren't directly interacting with MapRed but it's required by almost everything that interacts with hadoop. 
+* Common Hadoop mistake 2: Make sure your datanode is up. > hadoop dfsadmin -report
