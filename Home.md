@@ -17,12 +17,14 @@ Sqoop 1.4.6
 Shut Down all hadoop processes
 rm -Rf hadoop-username
 ./bin/hadoop namenode -format
-
-# Hints
-* When configuring Hive don't Waste your time on Derby.
-
+## bash_profile messed up
 * If you are new to a all this and end up messing up your bash_profile. By that I mean you give an incorrect path for JAVA etc -
 PATH=/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin
 http://apple.stackexchange.com/questions/22859/bash-ls-command-not-found
 http://hortonworks.com/hadoop-tutorial/using-commandline-manage-files-hdfs/
 http://hortonworks.com/hadoop-tutorial/using-commandline-manage-files-hdfs/
+
+
+# Hints
+* When configuring Hive don't Waste your time on Derby.
+
