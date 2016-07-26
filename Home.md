@@ -34,7 +34,7 @@ Now we are manufacturing a new car. It goes through all the stages of a car in t
 * Randomly add k centroids. compute distance of all the other points from this point  and determine the clusters.
 * Now recalculate centroid center and see which points fit into the cluster now.
 * Keep doing this till the clusters don't change anymore.
-* -*-
+ -*-
 * Agglomerative clustering-
 * Initially, treat all data-points as cluster
 ![](https://github.com/ghosh17/Predictive-Analysis/blob/master/cluster_agg.png)
