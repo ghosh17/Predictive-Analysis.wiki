@@ -36,7 +36,7 @@ Now we are manufacturing a new car. It goes through all the stages of a car in t
 * Keep doing this till the clusters don't change anymore.
 * Agglomerative clustering- Initially, treat all data-points as cluster
 ![](https://github.com/ghosh17/Predictive-Analysis/blob/master/cluster_agg.png)
-
+* As we increase or decrease the value we get more or less clusters.
 
 # Error Handling 
 ## If Datanode doesn't startup
