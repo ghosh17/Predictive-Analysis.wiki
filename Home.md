@@ -11,7 +11,7 @@ Hadoop is used in standalone mode or pseudo-distributed mode.
 
 
 
-**Fig2: This is an example of datasources from which data is derived
+**Fig2: This is an example of datasources from which data is derived**
 ![](https://github.com/ghosh17/Predictive-Analysis/blob/master/Data-Collection.png)
 
 # Version
