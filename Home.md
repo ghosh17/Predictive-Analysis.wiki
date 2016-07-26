@@ -9,3 +9,12 @@ Hadoop 2.7.2
 Spark 1.6.2
 Hive 2.1.0
 Sqoop 1.4.6
+
+# Error Handling 
+## If Datanode doesn't startup
+Shut Down all hadoop processes
+rm -Rf hadoop-username
+./bin/hadoop namenode -format
+
+# Hints
+When configuring Hive don't Waste your time on Derby.
