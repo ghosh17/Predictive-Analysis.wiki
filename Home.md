@@ -26,6 +26,18 @@ We want to find out similarities between different data. This similarity is base
 Say, we are producing cars. We have information ranging from the design of the product to manufacturing information to quality to field data. Now each car manufactured. See figure 2. Each car will produce different data for these individual components. Consider them attributes. Now we want to run clustering to segregate the data into groups. As an example say we select k = 3, this means we will create 3 groups. The assumption is that cars that perform well have similar attributes, which further assumes we have a lot of data to about this assumption. So now we have three groups one for good, one for average and one for problematic cars. In other words, we train our algorithm on this data. cool!
 Now we are manufacturing a new car. It goes through all the stages of a car in the making, continuously collecting data. Now we predict to see where our car will fall in this cluster. Will it be a good, average or a problematic car. Say it's problematic, using the above logic we can further predict what the problems might be in order to fix them.
 
+
+# Clustering
+ I used clustering and not a eigenvector centrality algorithm like pagerank because it doesn't have direct relations between data. In other words there are no edges.
+ Here's how Clustering works
+* Think of it as points in space or nodes in space.
+* Randomly add k centroids. compute distance of all the other points from this point  and determine the clusters.
+* Now recalculate centroid center and see which points fit into the cluster now.
+* Keep doing this till the clusters don't change anymore.
+* Agglomerative clustering- Initially, treat all data-points as cluster
+![](https://github.com/ghosh17/Predictive-Analysis/blob/master/cluster_agg.png)
+
+
 # Error Handling 
 ## If Datanode doesn't startup
 Shut Down all hadoop processes
