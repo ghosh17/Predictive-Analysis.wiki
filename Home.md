@@ -29,13 +29,13 @@ Now we are manufacturing a new car. It goes through all the stages of a car in t
 
 # Clustering
  I used clustering and not a eigenvector centrality algorithm like pagerank because it doesn't have direct relations between data. In other words there are no edges.
- Here's how Clustering works
+ 1. Here's how Clustering works
 * Think of it as points in space or nodes in space.
 * Randomly add k centroids. compute distance of all the other points from this point  and determine the clusters.
 * Now recalculate centroid center and see which points fit into the cluster now.
 * Keep doing this till the clusters don't change anymore.
- -*-
-* Agglomerative clustering-
+
+ 2. Agglomerative clustering-
 * Initially, treat all data-points as cluster
 ![](https://github.com/ghosh17/Predictive-Analysis/blob/master/cluster_agg.png)
 * As we increase or decrease the value of k the number of clusters increases or decreases respectively.
