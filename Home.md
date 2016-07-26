@@ -43,9 +43,9 @@ Now we are manufacturing a new car. It goes through all the stages of a car in t
 
 # Error Handling 
 ## If Datanode doesn't startup
-Shut Down all hadoop processes
-rm -Rf hadoop-username
-./bin/hadoop namenode -format
+* Shut Down all hadoop processes
+* rm -Rf hadoop-username
+* ./bin/hadoop namenode -format
 ## bash_profile messed up
 * If you are new to a all this and end up messing up your bash_profile. By that I mean you give an incorrect path for JAVA etc -
 PATH=/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin
