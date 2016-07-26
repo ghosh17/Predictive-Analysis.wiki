@@ -43,13 +43,13 @@ Now we are manufacturing a new car. It goes through all the stages of a car in t
 
 # Error Handling 
 ## If Datanode doesn't startup
-* Shut Down all hadoop processes
-* rm -Rf hadoop-username
-* ./bin/hadoop namenode -format
+* Shut Down all hadoop processes. `stop-hadoop.sh`
+* `rm -Rf hadoop-username`
+* `./bin/hadoop namenode -format`
 
 ## bash_profile error and nothing works in terminal
 If you are new to a all this and end up messing up your bash_profile. You can't edit anything, can't recompile the corrected bash_profile, etc. This probably means you gave an incorrect path for JAVA etc -
-PATH=/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin
+`PATH=/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin`
 http://apple.stackexchange.com/questions/22859/bash-ls-command-not-found
 http://hortonworks.com/hadoop-tutorial/using-commandline-manage-files-hdfs/
 http://hortonworks.com/hadoop-tutorial/using-commandline-manage-files-hdfs/
