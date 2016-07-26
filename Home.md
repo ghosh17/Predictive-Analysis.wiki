@@ -7,7 +7,9 @@ Hadoop is used in standalone mode or pseudo-distributed mode.
 **Fig1: Here is a model of the Architeccture.**
 ![](https://github.com/ghosh17/Predictive-Analysis/blob/master/Architecture.png)
 
-##################################
+
+
+
 
 **Fig2: This is an example of datasources from which data is derived
 ![](https://github.com/ghosh17/Predictive-Analysis/blob/master/Data-Collection.png)
