@@ -1,4 +1,6 @@
 Welcome to the Predictive-Analysis wiki!
+# Basic Introduction
+Predictive analysis is the method of predictive future events based on historical data. We compare attributed and segregate data into cluster. Then when we get unknown data we predict we try and predict which one of these segregated clusters this data will go into based on it's attributes. 
 
 # Introduction
 Big Data and Machine Learning Platform for Predictive Maintenance to minimize downtown in Manufacturing. Data Can be imported from a RDBMS database using SQOOP or a Simple CSV file. HDFS is used to store data. Hive is used for interacting with this data. Apache Spark's inbuilt Machine Learning library MLlib is used for machine learning algorithms such as k-means Clustering. 
