@@ -56,6 +56,9 @@ http://apple.stackexchange.com/questions/22859/bash-ls-command-not-found
 http://hortonworks.com/hadoop-tutorial/using-commandline-manage-files-hdfs/
 http://hortonworks.com/hadoop-tutorial/using-commandline-manage-files-hdfs/
 
+#Hadoop Corrupt Files
+hdfs fsck / -delete
+
 
 # Tips
 * When configuring Hive don't Waste your time on Derby.
