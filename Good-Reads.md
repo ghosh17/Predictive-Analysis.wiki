@@ -1,3 +1,5 @@
+PA - https://www.linkedin.com/pulse/predictive-analytics-manufacturing-why-how-non-data-vin-vashishta
+
 http://www.ibmbigdatahub.com/blog/new-predictive-analytics-solutions-oil-and-gas-industry
 
 https://arxiv.org/ftp/arxiv/papers/1412/1412.0755.pdf
